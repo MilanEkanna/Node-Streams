@@ -26,18 +26,32 @@ This repository covers:
 
 ```text
 .
-├── source.txt
-├── copy.txt
+├── generator.js  - Generates a source.txt file with 10,000 lines of sample data
+├── source.txt    - Source file containing generated data
+├── copy.txt      - Destination file created after stream operations
 │
-├── stream.js
-├── pipe.js
-├── pipeline.js
+├── app.js        - Demonstrates Readable & Writable Streams with manual backpressure handling
+├── pipe.js       - Demonstrates file copying using the pipe() method
+├── pipeline.js   - Demonstrates the pipeline() API with automatic error handling
 │
 ├── package.json
 └── README.md
 ```
 
 ---
+
+## 📁 File Descriptions
+
+| File | Description |
+|------|-------------|
+| `generator.js` | Generates a `source.txt` file containing 10,000 lines of sample text for stream testing. |
+| `source.txt` | Input file used as the source for all stream operations. |
+| `copy.txt` | Output file where streamed data is written. |
+| `app.js` | Demonstrates Readable and Writable Streams with manual backpressure handling using `pause()`, `resume()`, and the `drain` event. |
+| `pipe.js` | Demonstrates automatic data transfer between streams using the `pipe()` method. |
+| `pipeline.js` | Demonstrates the `pipeline()` API for safer stream handling with automatic cleanup and error management. |
+| `README.md` | Project documentation, setup instructions, and explanation of stream concepts. |
+
 
 ## Prerequisites
 
